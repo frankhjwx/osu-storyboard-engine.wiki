@@ -12,8 +12,8 @@ Scene2 = Scene([obj1, obj2, obj3])
 
 ### Methods
 #### append(something)
-It can add some new objects to the Scene.
-something: type can be Object, list of Object or Scene.
+It can add some new objects to the Scene.  
+* something: type can be Object, list of Object or Scene.
 ```python
 # add a new Object
 Scene1.append(obj)
