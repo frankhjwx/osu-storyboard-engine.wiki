@@ -15,7 +15,7 @@ It can add some new objects to the Scene.
 something: type can be Object, list of Object or Scene.
 ```python
 # add a new Object
-Scene1.append(object)
+Scene1.append(obj)
 
 # add a new list of Object
 Scene1.append([obj1, obj2, obj3])
