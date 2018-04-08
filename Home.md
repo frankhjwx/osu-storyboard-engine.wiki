@@ -1,4 +1,4 @@
-# Welcome to the OSU-Storyboard-Engine wiki!
+## Welcome to the OSU-Storyboard-Engine wiki!
 
 **OSU Storyboard Engine** is a developing Storyboard Creator in python 3.6 by [Yumeno Himiko](https://osu.ppy.sh/u/1806962), [yf_bmp](https://osu.ppy.sh/u/1243669) and [[Mahua]](https://osu.ppy.sh/u/568761).
 
