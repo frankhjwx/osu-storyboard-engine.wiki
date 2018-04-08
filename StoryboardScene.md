@@ -1,6 +1,7 @@
 ### Scene(objects=None)
 Generally speaking, Scene is a group of objects.  
 Create a new Scene, objects can be a list of Object.  
+
 Examples:
 >```python
 ># Create a new blank Scene
@@ -13,7 +14,9 @@ Examples:
 ### Methods
 #### append(something)
 It can add some new objects to the Scene.  
-* something: type can be Object, list of Object or Scene.
+* something: type can be Object, list of Object or Scene.  
+
+Examples:
 >```python
 ># add a new Object
 >Scene1.append(obj)
