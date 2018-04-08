@@ -33,4 +33,4 @@ Examples:
 
 #### Move(*args), Vector(*args), MoveX(*args), MoveY(*args), VectorX(*args), VectorY(*args), Rotate(*args) Scale(*args), Fade(*args), Color(*args), Parameter(*args), Loop(*args), Trigger(*args), LoopOut(*args)
 It can do operation on all Objects inside this Scene.  
-Please refer to [StoryboardObject](https://github.com/frankhjwx/OSU-Storyboard-Engine/wiki/StoryboardObject) for more info
+Please refer to [StoryboardObject](https://github.com/frankhjwx/OSU-Storyboard-Engine/wiki/StoryboardObject#moveargs) for more info
