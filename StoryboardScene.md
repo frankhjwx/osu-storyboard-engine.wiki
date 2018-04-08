@@ -1,4 +1,4 @@
-### StoryboardScene(objects=None)
+### Scene(objects=None)
 Generally speaking, Scene is a group of objects.  
 Create a new Scene, objects can be a list of Object.  
 Examples:
