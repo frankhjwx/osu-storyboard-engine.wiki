@@ -10,6 +10,8 @@ Examples:
 >
 ># Create a new Scene from a list of objects
 >Scene2 = Scene([obj1, obj2, obj3])
+>
+># Scene3 = Scene(obj) ×  because type of obj is Object instead of list
 >```
 
 ### Methods
