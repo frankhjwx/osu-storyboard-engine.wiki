@@ -22,3 +22,41 @@ In this wiki you will learn how this Storyboard Engine is built up and how to us
 
 ### BeatmapParser
  Not finished, TBD
+
+## A basic workflow of OSU Storyboard Engine
+1. Create a StoryboardManager  
+ >```python
+ >StoryboardManager = StoryboardManager(folder_path, filename, create_backup=true)
+ >```
+
+2. Set up the bgs of the beatmap so that it will be set hidden in storyboard (If this step is skipped, we won't generate a command for hiding the bgs)  
+ >```python
+ >StoryboardManager.set_bg([bg1, bg2, ...])
+ >```
+
+3. Create several scenes for the Storyboard  
+ >```python
+ >def testScene():
+ >   scene = Scene()
+ >   scene.append(Object1)
+ >   scene.append(Object2)
+ >   return scene
+ >```
+
+4. For every Object, it needs a definition
+ >```python
+ >Object1 = Object('SB/xxx.png')
+ >Object1.Move(0, 320, 240)
+ >```
+
+5. When all scenes are defined, time to throw them into the StoryboardManager!
+ >```python
+ >StoryboardManager.append_scene(Scene1)
+ >StoryboardManager.append_scene(Scene[diffx])
+ >```
+
+6. When set is done, time to generate the storyboard!
+ >```python
+ >SBManager.generate_storyboard(diff_specific=True)
+ >```
+
