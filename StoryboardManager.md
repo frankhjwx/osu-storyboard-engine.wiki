@@ -7,13 +7,13 @@
 Examples:
 ```python
 # to create a storyboard without creating any backups
-StoryboardManager = ('F:/osu/A nice song', 'A nice storyboard.osb')
+StoryboardManager = StoryboardManager('F:/osu/A nice song', 'A nice storyboard.osb')
 
 # create a storyboard with backup
-StoryboardManager = ('F:/osu/A nice song', 'A nice storyboard.osb', create_backup=True)
+StoryboardManager = StoryboardManager('F:/osu/A nice song', 'A nice storyboard.osb', create_backup=True)
 
 # restore old files
-StoryboardManager = ('F:/osu/A nice song', 'A nice storyboard.osb', restore_backup=True)
+StoryboardManager = StoryboardManager('F:/osu/A nice song', 'A nice storyboard.osb', restore_backup=True)
 ```
 
 ### Methods
