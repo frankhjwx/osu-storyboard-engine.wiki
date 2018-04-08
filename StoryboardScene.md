@@ -1,6 +1,7 @@
 ### Scene(objects=None)
 Generally speaking, Scene is a group of objects.  
-Create a new Scene, objects can be a list of Object.  
+It can create a new Scene object.
+* objects: it's None by default, but you can also set it as a list of objects to generate a Scene from them.
 
 Examples:
 >```python
