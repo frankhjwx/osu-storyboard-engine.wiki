@@ -57,7 +57,7 @@ In this wiki you will learn how this Storyboard Engine is built up and how to us
 
 6. When set is done, time to generate the storyboard!
  >```python
- >SBManager.generate_storyboard(diff_specific=True)
+ >StoryboardManager.generate_storyboard(diff_specific=True)
  >```
 
 7. Now take a cup of coffee and enjoy your work!
