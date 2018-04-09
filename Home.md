@@ -36,8 +36,10 @@ In this wiki you will learn how this Storyboard Engine is built up and how to us
 
 3. Create several scenes for the Storyboard  
  >```python
- >def testScene():
+ >def SakuraBurst():
  >   scene = Scene()
+ >   # ... definitions of Object1 and Object2
+ >   ... 
  >   scene.append(Object1)
  >   scene.append(Object2)
  >   return scene
