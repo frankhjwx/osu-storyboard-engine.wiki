@@ -16,7 +16,7 @@
 * content: The content of a Sentence, it will also create a set of letters for the Sentence.
 * start_t: The start time of a Sentence.
 * end_t: The end time of a Sentence.
-* character_renderer: The CharacterRenderer it bounded to.
+* character_renderer: The CharacterRenderer it is bounded to.
 
 Examples:
 >```python
@@ -41,7 +41,7 @@ It will append a letter to Sentence.letters
 * letter: a single Letter object.
 
 ## CharacterRenderer(font_path, font_size, file_path)
-This is a class for character render managing, it contains all text for render, and the font info.
+This is a class for character render managing, it contains all text for render, and the font info. Call CharacterRender in Sentence or LyricParser to add characters.
 * font_path: The path of the font you want to use, if it's a System Font, usually it's in C:/Windows/Fonts.
 * font_size: The size of the font, default value is **60**.
 * file_path: The path for SB elements, it would be a relative path like 'SB/lyrics/'. **Make sure you have a '/' char at the end of the path.**
@@ -50,6 +50,24 @@ Examples:
 >```python
 >
 > CR = CharacterRenderer(font_path='Fonts/LEVIBRUSH.TTF', font_size=60, file_path='SB/letters/')
+> blahblah = Sentence('Good day', 0, 1, CR)
 >
 >```
 
+### Method
+#### render()
+Render the letters inside the Renderer to file_path.
+
+Examples:
+>```python
+> CR.render()
+>```
+
+## LyricParser(character_renderer)
+* character_renderer: The CharacterRenderer it is bounded to.
+
+Create a LyricParser first, and then add ass files for parse. 
+
+**Our parser can only parse .ass files with no effect commands or with only {/k} commands, which is karaoke commands.** Refer to [Karaoke Effect here](http://docs.aegisub.org/3.2/ASS_Tags/). 
+
+Also if you want to learn how to create .ass subtitles, install [Aegisub](http://www.aegisub.org/) and find some tutorials on Youtube. It's not hard to learn!
