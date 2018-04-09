@@ -1,4 +1,4 @@
-### Object(file_name, object_type='Sprite', layer='Foreground', origin='Centre', x=320, y=240, frame_count=0, frame_delay=0, loop_type='')
+## Object(file_name, object_type='Sprite', layer='Foreground', origin='Centre', x=320, y=240, frame_count=0, frame_delay=0, loop_type='')
 Object is a smallest item for a piece of element in storyboard.  
 This can create a single Object for storyboards.
 * file_name: The file name of the object, relative path in the song folder.
