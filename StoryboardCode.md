@@ -1,4 +1,4 @@
-### Code(key, timing, data, easing=0, loop_level=0)
+## Code(key, timing, data, easing=0, loop_level=0)
 It creates a basic Code, it's a father class of all other Code commands, so it's not suggested to use Code straightly.
 If you want create a command, please make a child of this class.
 * key: The key of the Code, like 'M', 'T', etc.
