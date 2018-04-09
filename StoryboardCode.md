@@ -11,7 +11,7 @@ If you want create a command, please make a child of this class.
 #### get_string()
 Get the osb format of a Command.
 
-### Move(), Vector(), MoveX(), MoveY(), VectorX(), VectorY(), Rotate() Scale(), Fade(), Color(), Parameter(), Loop(), Trigger(), LoopOut()
+#### Move(), Vector(), MoveX(), MoveY(), VectorX(), VectorY(), Rotate() Scale(), Fade(), Color(), Parameter(), Loop(), Trigger(), LoopOut()
 Please refer to [StoryboardObject](https://github.com/frankhjwx/OSU-Storyboard-Engine/wiki/StoryboardObject#moveargs) section for more info.
 
 It's not suggested to use Code alone, please define them inside Object class.
