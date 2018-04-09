@@ -4,6 +4,11 @@
 
 In this wiki you will learn how this Storyboard Engine is built up and how to use them to create your own Storyboard!
 
+## Why use OSU Storyboard Engine?
+* It's based on Python language, you can import packages easily. Also you don't need to check types of your variables all the time!
+* Our Engine takes nearly all possible type of variables for input. For example, you can use **_int_** for timing, you can also use **_string_** for timing, even **_float_** for timing. As long as it's a reasonable input, our engine would always parse it.
+* Our Engine can parse lyrics easily, and support parse for karaoke lyrics.
+
 ## Structure of the Storyboard Engine
 ### StoryboardManager
  A class to manage all storyboards inside a beatmap, it also contains backup & restore operations.
