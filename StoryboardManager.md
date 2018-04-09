@@ -1,4 +1,4 @@
-### StoryboardManager(map_folder_path, storyboard_filename, create_backup=False, restore_backup=False)
+## StoryboardManager(map_folder_path, storyboard_filename, create_backup=False, restore_backup=False)
 * map_folder_path: defines the folder of the Beatmap
 * storyboard_filename: defines the filename of the Storyboard
 * create_backup: If you want to make a backup of old files, set it to True. **Note that if there are old backups, it won't produce new backups.**
