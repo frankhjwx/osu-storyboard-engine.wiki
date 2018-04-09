@@ -10,19 +10,19 @@ In this wiki you will learn how this Storyboard Engine is built up and how to us
 * Our Engine can parse lyrics easily, and support parse for karaoke lyrics.
 
 ## Structure of the Storyboard Engine
-### StoryboardManager
+### [StoryboardManager](https://github.com/frankhjwx/OSU-Storyboard-Engine/wiki/StoryboardManager)
  A class to manage all storyboards inside a beatmap, it also contains backup & restore operations.
 
-### Scene
+### [Scene](https://github.com/frankhjwx/OSU-Storyboard-Engine/wiki/StoryboardScene)
  Scene is a composition of several objects, we can do operations on Scene like what we do on objects, and it will affect all objects inside one scene. (Note that we do not do conflict checks)
 
-### Object
+### [Object](https://github.com/frankhjwx/OSU-Storyboard-Engine/wiki/StoryboardObject)
  Object marks a sprite or an animation of a storyboard, and it contains several commands to manage it's properties.
 
-### Code
+### [Code](https://github.com/frankhjwx/OSU-Storyboard-Engine/wiki/StoryboardCode)
  Code is a basic item of a storyboard, it defines a basic command.
 
-### LyricParser
+### [LyricParser](https://github.com/frankhjwx/OSU-Storyboard-Engine/wiki/LyricParser)
  LyricParser is a class for lyricparsing and character rendering, with character render method & ass reader method, we can generate single character based lyrics quickly.
 
 ### BeatmapParser
