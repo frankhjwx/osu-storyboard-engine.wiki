@@ -70,3 +70,8 @@ We also have [a finished project](https://github.com/frankhjwx/OSU-Storyboard-En
  >```
 
 7. Now take a cup of coffee and enjoy your work!
+
+## Others
+Contact [Yumeno Himiko](https://osu.ppy.sh/u/1806962) or examination#6454 on discord if you encountered any problems during the installation. 
+
+We also suggest join [OSU Storyboard Banquet](https://discord.gg/yghkqjy) to join our community!
