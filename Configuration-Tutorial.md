@@ -1,7 +1,7 @@
 ## Install Python 3.6
 Our project is based on python 3.6, install python 3 and configure environment paths before getting code from this site~ 
 
-Make sure it's python3 instead of python2, they differs **A LOT**!
+Make sure it's python3 instead of python2, they differ **A LOT**!
 
 You can follow [this document](https://docs.python.org/3/using/windows.html) to install python3, we also recommend use [PyCharm](https://www.jetbrains.com/pycharm/) as IDE for Storyboard Coding.
 
