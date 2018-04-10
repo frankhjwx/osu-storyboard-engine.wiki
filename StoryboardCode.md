@@ -7,7 +7,7 @@ If you want create a command, please make a child of this class.
 * easing: The easing of the Code, 0 as default.
 * loop_level: The loop_level of a code, used to indicate if it's inside a loop (**Loop** or **Trigger**).
 
-### Method
+### Methods
 #### get_string()
 Get the osb format of a Command.
 
