@@ -25,3 +25,4 @@
 >s1 = Scene1()
 >SBManager.append_scene(s1)
 >SBManager.generate_storyboard()
+>```
