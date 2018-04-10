@@ -77,3 +77,5 @@ Contact [Yumeno Himiko](https://osu.ppy.sh/u/1806962) or examination#6454 on dis
 If you have any nice ideas on improving this tool, or want to contribute to it, don't hesitate to create Issue threads or make some Pull requests! We'd appreciate your hard work! 
 
 We also suggest join [OSU Storyboard Banquet](https://discord.gg/yghkqjy) to join our community!
+
+中文玩家可以加qq群 340505133 蟹蟹
