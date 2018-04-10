@@ -4,7 +4,7 @@
 * index: The index of the Letter, it's used for character render.
 * start_t: The start time of the Letter.
 * end_t: The end time of the Letter. 
-### Member
+### Members
 * character: The char of the Letter.
 * id: The index of the Letter.
 * start_t: The start time of the Letter.
@@ -24,13 +24,13 @@ Examples:
 > new_sentence = Sentence('Hello World!', 10000, '01:05:023', CR)
 >```
 
-### Member
+### Members
 * letters: A list of Letters, use 'for letter in Sentence.letters' loop to visit all letters inside a Sentence.
 * content: The content of a Sentence, in string format.
 * start_t: The start time of a Sentence.
 * end_t: The end time of a Sentence.
 
-### Method
+### Methods
 #### set_time(start_t, end_t)
 It can change the start time and the end time for a single Sentence.
 * start_t: The start time of a Sentence.
@@ -54,7 +54,7 @@ Examples:
 >
 >```
 
-### Method
+### Methods
 #### render()
 Render the letters inside the Renderer to file_path.
 
