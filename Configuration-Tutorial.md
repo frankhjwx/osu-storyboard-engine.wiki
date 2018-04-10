@@ -14,7 +14,7 @@ If you still have problem getting the package, you may Google it and I'm sure yo
 Since our project is not done， we only support git clone for now. We'll create a pip project when it's finished.
 
 Get the reposity
-> git clone git@github.com:frankhjwx/OSU-Storyboard-Engine.git
+> git clone https://github.com/frankhjwx/osu-storyboard-engine.git
 
 Put the repo into your local file system, and the setting is done!
 
