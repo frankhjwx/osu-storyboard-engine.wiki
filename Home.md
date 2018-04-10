@@ -4,7 +4,7 @@
 
 In this wiki you will learn how this Storyboard Engine is built up and how to use them to create your own Storyboard!
 
-We also have a finished project for reference! [Check it out](https://github.com/frankhjwx/OSU-Storyboard-Engine/blob/master/Storyboard%20Engine/Oriental%20Blossom%20SB.py) if you want to start quickly.
+We also have [a finished project](https://github.com/frankhjwx/OSU-Storyboard-Engine/blob/master/Storyboard%20Engine/Oriental%20Blossom%20SB.py) for reference! Check it out if you want to start quickly.
 
 ## Why use OSU Storyboard Engine?
 * It's based on Python language, you can import packages easily. Also you don't need to check types of your variables all the time!
