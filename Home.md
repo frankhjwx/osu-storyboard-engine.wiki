@@ -72,6 +72,8 @@ We also have [a finished project](https://github.com/frankhjwx/OSU-Storyboard-En
 7. Now take a cup of coffee and enjoy your work!
 
 ## Others
-Contact [Yumeno Himiko](https://osu.ppy.sh/u/1806962) or examination#6454 on discord if you encountered any problems during the installation. 
+Contact [Yumeno Himiko](https://osu.ppy.sh/u/1806962) or examination#6454 on discord if you encountered any problems while using this tool.
+
+If you have any nice ideas on improving this tool, or want to contribute to it, don't hesitate to create Issue threads or make some Pull requests! We'd appreciate your hard work! 
 
 We also suggest join [OSU Storyboard Banquet](https://discord.gg/yghkqjy) to join our community!
