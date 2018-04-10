@@ -71,3 +71,27 @@ Create a LyricParser first, and then add ass files for parse.
 **Our parser can only parse .ass files with no effect commands or with only {/k} commands, which is karaoke commands.** Refer to [Karaoke Effect here](http://docs.aegisub.org/3.2/ASS_Tags/). 
 
 Also if you want to learn how to create .ass subtitles, install [Aegisub](http://www.aegisub.org/) and find some tutorials on Youtube. It's not hard to learn!
+
+### Members
+* sentences: It contains a list of Sentence generated from .ass subtitle files.
+
+### Methods
+#### ass_reader(file_name)
+This is a function for parsing ASS subs, and it will return all parsed sentences to LyricParser.sentences. Our class is able to read several ass subs, however we still suggest you parse only one subtitle file to control easily.
+* file_name: The path of the ass file.
+
+Examples:
+>```python
+> # CR is a CharacterRenderer defined before
+> LP = LyricParser(CR)
+> LP.ass_reader('Subtitles\hana ni natta.ass')
+>```
+
+#### get_sentences()
+Get the sentences the parser parsed.
+
+Examples:
+>```python
+> Sentences = LP.get_sentences()
+>```
+
