@@ -147,7 +147,7 @@ Examples:
 >```
 
 #### VectorX(*args)
-Generate a **VX** command for Object, we support 4 definitions for VectorX, which are
+Generate a **VX** command for Object, we support 5 definitions for VectorX, which are
 * VectorX(easing, start_t, end_t, start_x, end_x)
 * VectorX(start_t, end_t, start_x, end_x) , this one takes 0 as default easing
 * VectorX(start_t, end_t, start_x)
@@ -174,7 +174,7 @@ Examples:
 >```
 
 #### VectorY(*args)
-Generate a **VY** command for Object, we support 4 definitions for VectorY, which are
+Generate a **VY** command for Object, we support 5 definitions for VectorY, which are
 * VectorY(easing, start_t, end_t, start_y, end_y)
 * VectorY(start_t, end_t, start_y, end_y) , this one takes 0 as default easing
 * VectorY(start_t, end_t, start_y)
@@ -201,7 +201,7 @@ Examples:
 >```
 
 #### Rotate(*args)
-Generate a **R** command for Object, we support 4 definitions for Rotate, which are
+Generate a **R** command for Object, we support 5 definitions for Rotate, which are
 * Rotate(easing, start_t, end_t, start_r, end_r)
 * Rotate(start_t, end_t, start_r, end_r) , this one takes 0 as default easing
 * Rotate(start_t, end_t, start_r)
@@ -230,7 +230,7 @@ Examples:
 >```
 
 #### Scale(*args)
-Generate a **S** command for Object, we support 4 definitions for Scale, which are
+Generate a **S** command for Object, we support 5 definitions for Scale, which are
 * Scale(easing, start_t, end_t, start_s, end_s)
 * Scale(start_t, end_t, start_s, end_s) , this one takes 0 as default easing
 * Scale(start_t, end_t, start_s)
@@ -257,7 +257,7 @@ Examples:
 >```
 
 #### Fade(*args)
-Generate a **F** command for Object, we support 4 definitions for Fade, which are
+Generate a **F** command for Object, we support 5 definitions for Fade, which are
 * Fade(easing, start_t, end_t, start_f, end_f)
 * Fade(start_t, end_t, start_f, end_f) , this one takes 0 as default easing
 * Fade(start_t, end_t, start_f)
@@ -284,7 +284,7 @@ Examples:
 >```
 
 #### Color(*args)
-Generate a **C** command for Object, we support several definitions for Color, but generally there're 4, which are
+Generate a **C** command for Object, we support several definitions for Color, but generally there're 5, which are
 * Color(easing, start_t, end_t, start_c, end_c)
 * Color(start_t, end_t, start_c, end_c) , this one takes 0 as default easing
 * Color(start_t, end_t, start_c)
@@ -315,7 +315,7 @@ Examples:
 >```
 
 #### Parameter(*args)
-Generate a **P** command for Object, we support 3 definitions for Parameter, which are
+Generate a **P** command for Object, we support 4 definitions for Parameter, which are
 * Parameter(easing, start_t, end_t, parameter)
 * Parameter(start_t, end_t, parameter) , this one takes 0 as default easing
 * Parameter(start_t, parameter)
