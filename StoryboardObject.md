@@ -404,3 +404,13 @@ Examples:
 #### remove_by_index(index)
 This command will remove a specific code from Object, count from index 1.
 * index: The target Code's index
+
+
+#### get_status(timing)
+Get the object status at timing, it will return a dictionary containing 'M', 'F', 'S', 'V', 'MX', 'MY', 'VX', 'VY', 'R', 'C' commands.
+
+Examples:
+>```python
+> status = obj.get_status(5000)
+> # status = {'M': [300, 500], 'F': None, 'S': None, 'V': [854, 480], 'MX': None, 'MY': None, 'VX': None, 'VY': None, 'R': ['31.416'], 'C': None}
+>```
