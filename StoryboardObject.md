@@ -39,13 +39,16 @@ Examples:
 >```
 
 #### Move(*args)
-Generate a **M** command for Object, we support 4 definitions for Move, which are
+Generate a **M** command for Object, we support 5 definitions for Move, which are
 * Move(easing, start_t, end_t, start_x, start_y, end_x, end_y)
 * Move(start_t, end_t, start_x, start_y, end_x, end_y) , this one takes 0 as default easing
 * Move(start_t, end_t, start_x, start_y)
 * Move(start_t, start_x, start_y)
+* Move(start_x, start_y)
 
 Check Examples for more. Official definition of Move Command is [here](https://osu.ppy.sh/help/wiki/Storyboard_Scripting/Commands#move-(m)-command).
+
+>*Warning, Move(start_x, start_y) can only be used when the Object has at least one code defining start time.*
 
 Examples:
 >```python
@@ -63,13 +66,16 @@ Examples:
 >```
 
 #### Vector(*args)
-Generate a **V** command for Object, which can scale an object in two directions. We support 4 definitions for Vector, which are
+Generate a **V** command for Object, which can scale an object in two directions. We support 5 definitions for Vector, which are
 * Vector(easing, start_t, end_t, start_x, start_y, end_x, end_y)
 * Vector(start_t, end_t, start_x, start_y, end_x, end_y) , this one takes 0 as default easing
 * Vector(start_t, end_t, start_x, start_y)
 * Vector(start_t, start_x, start_y)
+* Vector(start_x, start_y)
 
 Check Examples for more. Official definition of Vector Command is [here](https://osu.ppy.sh/help/wiki/Storyboard_Scripting/Commands#scale-(s)-command).
+
+>*Warning, Vector(start_x, start_y) can only be used when the Object has at least one code defining start time.*
 
 Examples:
 >```python
@@ -87,13 +93,16 @@ Examples:
 >```
 
 #### MoveX(*args)
-Generate a **MX** command for Object, we support 4 definitions for MoveX, which are
+Generate a **MX** command for Object, we support 5 definitions for MoveX, which are
 * MoveX(easing, start_t, end_t, start_x, end_x)
 * MoveX(start_t, end_t, start_x, end_x) , this one takes 0 as default easing
 * MoveX(start_t, end_t, start_x)
 * MoveX(start_t, start_x)
+* MoveX(start_x)
 
 Check Examples for more. Official definition of MoveX Command is [here](https://osu.ppy.sh/help/wiki/Storyboard_Scripting/Commands#move-(m)-command).
+
+>*Warning, MoveX(start_x) can only be used when the Object has at least one code defining start time.*
 
 Examples:
 >```python
@@ -111,13 +120,16 @@ Examples:
 >```
 
 #### MoveY(*args)
-Generate a **MY** command for Object, we support 4 definitions for MoveY, which are
+Generate a **MY** command for Object, we support 5 definitions for MoveY, which are
 * MoveY(easing, start_t, end_t, start_y, end_y)
 * MoveY(start_t, end_t, start_y, end_y) , this one takes 0 as default easing
 * MoveY(start_t, end_t, start_y)
 * MoveY(start_t, start_y)
+* MoveY(start_y)
 
 Check Examples for more. Official definition of MoveY Command is [here](https://osu.ppy.sh/help/wiki/Storyboard_Scripting/Commands#move-(m)-command).
+
+>*Warning, MoveY(start_y) can only be used when the Object has at least one code defining start time.*
 
 Examples:
 >```python
@@ -140,8 +152,11 @@ Generate a **VX** command for Object, we support 4 definitions for VectorX, whic
 * VectorX(start_t, end_t, start_x, end_x) , this one takes 0 as default easing
 * VectorX(start_t, end_t, start_x)
 * VectorX(start_t, start_x)
+* VectorX(start_x)
 
 Check Examples for more. Sorry but there's no official definition for VX, VX does a scale for a object only in x direction.
+
+>*Warning, VectorX(start_x) can only be used when the Object has at least one code defining start time.*
 
 Examples:
 >```python
@@ -164,8 +179,11 @@ Generate a **VY** command for Object, we support 4 definitions for VectorY, whic
 * VectorY(start_t, end_t, start_y, end_y) , this one takes 0 as default easing
 * VectorY(start_t, end_t, start_y)
 * VectorY(start_t, start_y)
+* VectorY(start_t, start_y)
 
 Check Examples for more. Sorry but there's no official definition for VY, VY does a scale for a object only in y direction.
+
+>*Warning, VectorY(start_y) can only be used when the Object has at least one code defining start time.*
 
 Examples:
 >```python
@@ -188,10 +206,13 @@ Generate a **R** command for Object, we support 4 definitions for Rotate, which 
 * Rotate(start_t, end_t, start_r, end_r) , this one takes 0 as default easing
 * Rotate(start_t, end_t, start_r)
 * Rotate(start_t, start_r)
+* Rotate(start_r)
 
 Note that start_r and end_r should be [radian value](https://en.wikipedia.org/wiki/Radian) instead of degree value. Here 2π ≈ 6.28318 means a cycle. 
  
 Check Examples for more. Official definition of Rotate Command is [here](https://osu.ppy.sh/help/wiki/Storyboard_Scripting/Commands#rotate-(r)-command).
+
+>*Warning, Roatate(start_r) can only be used when the Object has at least one code defining start time.*
 
 Examples:
 >```python
@@ -214,8 +235,11 @@ Generate a **S** command for Object, we support 4 definitions for Scale, which a
 * Scale(start_t, end_t, start_s, end_s) , this one takes 0 as default easing
 * Scale(start_t, end_t, start_s)
 * Scale(start_t, start_s)
+* Scale(start_s)
 
 Check Examples for more. Official definition of Scale Command is [here](https://osu.ppy.sh/help/wiki/Storyboard_Scripting/Commands#scale-(s)-command).
+
+>*Warning, Scale(start_s) can only be used when the Object has at least one code defining start time.*
 
 Examples:
 >```python
@@ -238,8 +262,11 @@ Generate a **F** command for Object, we support 4 definitions for Fade, which ar
 * Fade(start_t, end_t, start_f, end_f) , this one takes 0 as default easing
 * Fade(start_t, end_t, start_f)
 * Fade(start_t, start_f)
+* Fade(start_f)
 
 Check Examples for more. Official definition of Fade Command is [here](https://osu.ppy.sh/help/wiki/Storyboard_Scripting/Commands#fade-(f)-command).
+
+>*Warning, Fade(start_f) can only be used when the Object has at least one code defining start time.*
 
 Examples:
 >```python
@@ -262,10 +289,13 @@ Generate a **C** command for Object, we support several definitions for Color, b
 * Color(start_t, end_t, start_c, end_c) , this one takes 0 as default easing
 * Color(start_t, end_t, start_c)
 * Color(start_t, start_c)
+* Color(start_c)
 
 Note that start_c and end_c should be a list for colors, for red it will be [255, 0, 0]. However, we also support directly tap r,g,b values for a Color.
 
 Check Examples for more. Official definition of Color Command is [here](https://osu.ppy.sh/help/wiki/Storyboard_Scripting/Commands#color-/-colour-(c)-command).
+
+>*Warning, Color(start_c) can only be used when the Object has at least one code defining start time.*
 
 Examples:
 >```python
@@ -289,9 +319,12 @@ Generate a **P** command for Object, we support 3 definitions for Parameter, whi
 * Parameter(easing, start_t, end_t, parameter)
 * Parameter(start_t, end_t, parameter) , this one takes 0 as default easing
 * Parameter(start_t, parameter)
+* Parameter(parameter)
 
 Supported parameters are 'H', 'V' and 'A', which means flip horizontally, flip vertically and use additive-color blending separately.
 Check Examples for more. Official definition of Parameter Command is [here](https://osu.ppy.sh/help/wiki/Storyboard_Scripting/Commands#parameter-(p)-command).
+
+>*Warning, Parameter(parameter) can only be used when the Object has at least one code defining start time.*
 
 Examples:
 >```python
