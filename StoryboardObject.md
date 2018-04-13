@@ -406,7 +406,7 @@ This command will remove a specific code from Object, count from index 1.
 * index: The target Code's index
 
 
-#### get_status(timing)
+#### get_status(timing)  (Not finished, with a lot of bugs)
 Get the object status at timing, it will return a dictionary containing 'M', 'F', 'S', 'V', 'MX', 'MY', 'VX', 'VY', 'R', 'C' commands.
 
 Examples:
